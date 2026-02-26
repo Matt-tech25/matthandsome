@@ -1,0 +1,136 @@
+ :root {
+            --primary-yellow: #ffbe33;
+            --dark-blue: #222831;
+            --white: #ffffff;
+            --card-gray: #f1f2f3;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Open Sans', sans-serif;
+            color: #0c0c0c;
+            transition: smooth;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: var(--dark-blue);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active { color: var(--primary-yellow); }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+        }
+
+        /* Transparent Search (from Screenshot 2) */
+        .search-box {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+            padding: 5px 10px;
+            color: white;
+            outline: none;
+        }
+
+        .btn-order {
+            background-color: var(--primary-yellow);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- Hero Section (from Screenshot 1) --- */
+        .hero {
+            background-color: var(--dark-blue);
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; margin: 0; }
+        .hero-text p { margin: 20px 0; line-height: 1.6; color: #dcdcdc; }
+
+        .hero-img { flex: 1; text-align: right; }
+        .hero-img img { width: 100%; max-width: 550px; }
+
+        /* --- Menu Section (from Screenshot 4 & 7) --- */
+        .menu-section { padding: 80px 10%; text-align: center; }
+        .menu-section h2 { font-family: 'Dancing Script', cursive; font-size: 3rem; }
+
+        .filters { display: flex; justify-content: center; gap: 15px; margin-bottom: 50px; }
+        .filter-btn {
+            padding: 8px 30px;
+            border-radius: 20px;
+            border: none;
+            background: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .filter-btn.active { background: var(--dark-blue); color: white; }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-card {
+            background: var(--card-gray);
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: left;
+        }
+
+        .card-top {
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            border-bottom-left-radius: 45px; /* The specific curve from screenshot 4 */
+            background: var(--card-gray);
+        }
+
+        .card-top img { width: 150px; }
+
+        .card-bottom {
+            background: var(--dark-blue);
+            color: white;
+            padding: 25px;
+        }
+
+        /* --- About Section (from Screenshot 5) --- */
+        .about { background: var(--dark-blue); padding: 80px 10%; display: flex; align-items: center; gap: 50px; color: white; }
+        .about-img { flex: 1; }
+        .about-text { flex: 1; }
+        .about-text h2 { font-family: 'Dancing Script', cursive; font-size: 3rem; }

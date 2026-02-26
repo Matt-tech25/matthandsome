@@ -1,0 +1,184 @@
+   :root {
+            --primary-yellow: #ffbe33;
+            --dark-bg: #101010;
+            --white: #ffffff;
+            --text-grey: #dcdcdc;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--white);           
+            overflow-x: hidden;
+            transition: smooth;
+            
+        }
+
+        /* 3D Particle Canvas */
+        #bgCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: var(--dark-bg);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+            transition: cubic-bezier(0.86, 0, 0.07, 1);
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a.active, nav a:hover {
+            color: var(--primary-yellow);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Transparent Search Bar (From your screenshot request) */
+        .search-container {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 8px 15px;
+            color: white;
+            outline: none;
+            width: 150px;
+            transition: 0.3s;
+        }
+
+        .search-bar:focus {
+            width: 200px;
+            background: rgba(255, 255, 255, 0.2);
+            border-color: var(--primary-yellow);
+        }
+
+        .btn-order {
+            background: var(--primary-yellow);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: var(--dark-bg);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 500px;
+            color: var(--white);
+        }
+
+        .hero-content h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            color: var(--text-grey);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .hero-image img {
+            width: 110%;
+            max-width: 600px;
+            filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+        }
+
+        /* --- Menu Section --- */
+        .menu-section {
+            padding: 80px 10%;
+            text-align: center;
+            background: white;
+            position: relative;
+            z-index: 5;
+        }
+
+        .menu-section h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            margin-bottom: 40px;
+        }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            padding: 10px 30px;
+            border-radius: 25px;
+            border: none;
+            background: none;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .filter-btn.active {
+            background: #222831;
+            color: white;
+        }
+
+        .filter-btn:hover:not(.active) {
+            color: var(--primary-yellow);
+        }

@@ -1,0 +1,132 @@
+  :root {
+            --primary: #ffbe33;
+            --dark: #222831;
+            --white: #ffffff;
+            --gray: #f1f2f3;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+            transition: smooth;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background: var(--dark);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        nav a.active { color: var(--primary); }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+        }
+
+        .btn-order {
+            background: var(--primary);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Transparent Search Bar (From Image 2) */
+        .search-box {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+            padding: 5px 15px;
+            color: white;
+            outline: none;
+            backdrop-filter: blur(5px);
+        }
+
+        /* --- Hero Section (From Image 1) --- */
+        .hero {
+            background: var(--dark);
+            padding: 100px 10%;
+            display: flex;
+            align-items: center;
+            color: white;
+            min-height: 80vh;
+        }
+
+        .hero-text { flex: 1; }
+        .hero-text h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .hero-image { flex: 1; text-align: right; }
+        .hero-image img {
+            width: 100%;
+            max-width: 550px;
+            filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+        }
+
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            padding: 10px 30px;
+            border-radius: 25px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .filter-btn.active { background: var(--dark); color: white; }
+
+       
+
+        .card-img {
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            background: var(--gray);
+            border-bottom-left-radius: 45px;
+        }
+
+        .card-img img { width: 160px; }
+
+        .card-info {
+            background: var(--dark);
+            color: white;
+            padding: 25px;
+        }
+
+       
